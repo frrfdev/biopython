@@ -1,0 +1,8 @@
+[project]
+name = "biopython-adenina"
+version = "0.1.0"
+description = "Exemplo simples de como criar uma adenina usando Biopython"
+requires-python = ">=3.10"
+dependencies = [
+    "biopython>=1.83",
+]
